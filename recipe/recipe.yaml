@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "4.3.10"
+  version: "4.4.1"
 
 package:
   name: pptxgenjs-plus
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/pptxgenjs-plus/-/pptxgenjs-plus-${{ version }}.tgz
-  sha256: f2de23ecdb8cd491dac5eb50e3b9869d5279d8de772aaf4bd60076c39b277b4e
+  sha256: c8d6b76a1fb34c6afc596900bacd0cfe6d1632af02472e97a2038fa7b42dff1b
 
 build:
   number: 0
